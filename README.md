@@ -28,3 +28,6 @@ File project information: step by step on creating a new repo.
 21. (Git push) now should show up in the git hub repo
 
 
+Additional information added from new branch (projectgit): 245582 GNC safe password
+
+
