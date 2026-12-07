@@ -30,4 +30,7 @@ File project information: step by step on creating a new repo.
 
 Additional information added from new branch (projectgit): 245582 GNC safe password
 
+22. When you are done taking your new branch and merging the info to the main. You need to go back to the original branch from your terminal. (Git checkout main) and then (get pull) to update your local repository w/ the new info because it's updated on the remote one already.
+
+
 
